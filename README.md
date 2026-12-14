@@ -1,8 +1,39 @@
 # Fiber Patch CAD
 
+[简体中文](README.zh-CN.md) · [Sample workbook](docs/example.xlsx) · [Sample DXF](docs/example.dxf) · [Contributing](CONTRIBUTING.md)
+
 Turn an Excel patch list into editable CAD drawings for fiber access networks. The same rows drive both the end-to-end route and the equipment panels, so a change to a core number only needs to be entered once.
 
 The desktop interface, workbook headers and drawing labels are in **Simplified Chinese**. This public edition includes a synthetic example, a simple sheet border and a Python API. No activation is required.
+
+The maintainer and colleagues use this workflow to prepare fiber patching drawings at work. All examples here use fictional sites and ports.
+
+## Follow a jumper from Excel to CAD
+
+<table>
+<tr><th>Excel input · rows 6–9</th><th>DXF route detail</th></tr>
+<tr><td valign="top">
+
+**Demo equipment room**
+
+- J1A · 5800-1-3-5
+- FC-SC-15M
+- ODF1-ODU1-01c
+
+**Fiber cable to CAB-01**
+
+- J1B · A-1-1c
+- FC-FC-3M
+- B-6-8c
+
+Change G6 from 5 to 7 and export again. The first route should now show <code>5800-1-3-7</code>.
+
+</td><td width="44%"><img src="docs/route.png" alt="Demo PON 5 → ODF 01 → CAB-01 A-1-1c → B-6-8c"></td></tr>
+</table>
+
+Both routes share the equipment room (left) and the cabinet (right). Green lines trace the jumpers. Open the image to zoom in.
+
+![Demo and CAB-01](docs/panels.png)
 
 ## Try it on Windows
 
