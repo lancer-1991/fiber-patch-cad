@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.py[cod]
+*.xlsx
+*.dwg
+*.dxf
+*.exe
+*.log
+*.json
+.env*
+*.pem
+*.key
+output*/
+build/
+dist/
